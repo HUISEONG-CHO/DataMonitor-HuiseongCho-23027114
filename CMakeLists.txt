@@ -10,7 +10,11 @@ set(JSON_SOURCES
     src/json/JsonSerializer.cpp
 )
 
-add_executable(DataMonitor src/main.cpp ${JSON_SOURCES})
+add_executable(DataMonitor
+    src/main.cpp
+    src/reader/JsonReader.cpp
+    ${JSON_SOURCES}
+)
 target_include_directories(DataMonitor PRIVATE src)
 
 include(FetchContent)
