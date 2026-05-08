@@ -1,0 +1,28 @@
+Phase    : PoC3-Phase4
+Stage    : 통합 검증 (콘솔 출력)
+Date     : 2026-05-08
+Result   : PASS
+
+[콘솔 출력 결과 — 파일 있을 때]
+=== Data Monitor ===
+Commands: [r] Refresh  [q] Quit
+====================
+> === Records ===
+  ID=1 | Name=Temperature | Value=36.5
+  ID=2 | Name=Pressure    | Value=103.5
+===============
+> Goodbye.
+
+[콘솔 출력 결과 — 파일 없을 때]
+=== Data Monitor ===
+Commands: [r] Refresh  [q] Quit
+====================
+> [ERROR] File not found: records.json
+> Goodbye.
+
+[완료 기준 체크]
+- r 입력 시 records.json 읽어 레코드 목록 출력 : OK
+- 파일 없을 시 에러 메시지 출력               : OK
+- q 입력 시 정상 종료                         : OK
+- Read-only 준수 (데이터 수정 없음)           : OK
+- GTest 9/9 회귀 없음                         : OK
