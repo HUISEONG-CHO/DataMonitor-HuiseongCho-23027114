@@ -13,6 +13,7 @@ set(JSON_SOURCES
 add_executable(DataMonitor
     src/main.cpp
     src/reader/JsonReader.cpp
+    src/display/ConsoleDisplay.cpp
     ${JSON_SOURCES}
 )
 target_include_directories(DataMonitor PRIVATE src)
